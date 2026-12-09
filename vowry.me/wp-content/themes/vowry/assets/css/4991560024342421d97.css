@@ -1,0 +1,48 @@
+/* The invitation background toggles auto-scroll when clicked. */[data-ws-invitation-root] #invitation-content{cursor:pointer}/* Preserve the expected cursor on controls excluded from auto-scroll toggling. */[data-ws-invitation-root] #invitation-content form,[data-ws-invitation-root] #invitation-content audio,[data-ws-invitation-root] #invitation-content video,[data-ws-invitation-root] #invitation-content iframe,[data-ws-invitation-root] #invitation-content [role="dialog"],[data-ws-invitation-root] #invitation-content [data-ws-album-lightbox]{cursor:default}[data-ws-invitation-root] #invitation-content input,[data-ws-invitation-root] #invitation-content textarea,[data-ws-invitation-root] #invitation-content [contenteditable="true"]{cursor:text}[data-ws-invitation-root] #invitation-content a[href],[data-ws-invitation-root] #invitation-content button,[data-ws-invitation-root] #invitation-content label,[data-ws-invitation-root] #invitation-content select,[data-ws-invitation-root] #invitation-content summary,[data-ws-invitation-root] #invitation-content [role="button"],[data-ws-invitation-root] #invitation-content [role="link"],[data-ws-invitation-root] #invitation-content [role="tab"]{cursor:pointer}[data-ws-attendance-legacy][hidden],select[data-ws-rsvp-override-choice][hidden]{display:none !important}.ws-attendance-v1{display:grid;gap:8px;min-width:0;margin:0 0 16px;padding:0;border:0;color:inherit;font:inherit}.ws-attendance-v1 legend{margin-bottom:8px;padding:0;color:inherit;font:inherit;font-weight:600}.ws-attendance-v1 select{width:100%;min-height:42px;padding:8px 12px;border:1px solid #d8d1c7;border-radius:8px;background:#fff;color:#1f1c19;font:inherit}.ws-attendance-v1--radio{display:grid;gap:8px;min-width:0}.ws-attendance-v1--radio label{display:flex;align-items:center;gap:10px;min-height:38px;cursor:pointer}.ws-attendance-v1--radio input[type="radio"]{flex:0 0 auto;accent-color:currentColor}/* Keep each template's original RSVP classes on the new control. These rules
+   only provide a baseline where the template has no matching control style. */.ws-attendance-v1--styled{box-sizing:border-box;width:100%;min-width:0;margin:0;padding:0;border:0;color:inherit;font:inherit}:where(.ws-attendance-v1--styled) legend{margin-bottom:8px;padding:0;color:inherit;font:inherit;font-weight:600}:where(.ws-attendance-v1--styled) select{width:100%;min-height:42px;padding:8px 12px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:inherit}:where(.ws-attendance-v1--styled) .ws-attendance-v1--radio{display:grid;gap:8px}:where(.ws-attendance-v1--styled) .ws-attendance-v1--radio label{display:flex;align-items:center;gap:10px;min-height:38px;cursor:pointer}/* body.ws-thiep-cuoi-single {
+    margin: 0;
+    background: #f8f2eb;
+    color: #1f2937;
+}
+
+.ws-thiep-cuoi-single__shell {
+    min-height: 100vh;
+}
+
+.ws-thiep-cuoi-single__fallback {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 64px 20px;
+}
+
+.ws-thiep-cuoi-single__fallback-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
+}
+
+.ws-thiep-cuoi-single__fallback-card h1 {
+    margin-top: 0;
+}
+
+.ws-thiep-cuoi-single__meta {
+    margin-top: 16px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.ws-thiep-cuoi-single__meta strong {
+    color: #0f172a;
+}
+
+.ws-thiep-cuoi-error {
+    max-width: 480px;
+    margin: 80px auto;
+    padding: 32px;
+    text-align: center;
+    color: #64748b;
+    font-family: sans-serif;
+    font-size: 14px;
+} */
